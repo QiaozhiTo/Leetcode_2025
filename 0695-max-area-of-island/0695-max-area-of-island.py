@@ -9,7 +9,7 @@ class Solution:
         directions = [[1, 0], [-1, 0], [0, 1], [0, -1]]
 
         def bfs(r, c):
-            area = 1
+            res = 1
             q = deque()
             q.append((r, c))
             grid[r][c] = 0
@@ -21,8 +21,8 @@ class Solution:
                         continue
                     q.append((nr, nc))
                     grid[nr][nc] = 0
-                    area += 1
-            return area
+                    res += 1
+            return res
         
         for r in range(rows):
             for c in range(cols):

@@ -605,6 +605,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0261-graph-valid-tree](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0261-graph-valid-tree) |
 | [0399-evaluate-division](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0695-max-area-of-island) |
 ## Ordered Set
 |  |
 | ------- |

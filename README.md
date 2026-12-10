@@ -398,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0590-n-ary-tree-postorder-traversal](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0684-redundant-connection](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0743-network-delay-time) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1462-course-schedule-iv](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/1462-course-schedule-iv) |
@@ -427,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0463-island-perimeter) |
 | [0684-redundant-connection](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0743-network-delay-time) |
 | [0752-open-the-lock](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0752-open-the-lock) |
 | [0994-rotting-oranges](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -489,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0743-network-delay-time](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0767-reorganize-string) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1014-k-closest-points-to-origin](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/1014-k-closest-points-to-origin) |
@@ -595,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0310-minimum-height-trees](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0310-minimum-height-trees) |
 | [0399-evaluate-division](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0743-network-delay-time) |
 | [0997-find-the-town-judge](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0997-find-the-town-judge) |
 | [1462-course-schedule-iv](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/1462-course-schedule-iv) |
 ## Union-Find
@@ -636,6 +640,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0399-evaluate-division) |
+| [0743-network-delay-time](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0743-network-delay-time) |
 ## Bellman–Ford Algorithm
 |  |
 | ------- |
@@ -644,4 +649,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0399-evaluate-division) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->

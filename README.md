@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0621-task-scheduler) |
 | [0682-baseball-game](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0682-baseball-game) |
 | [0695-max-area-of-island](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0721-accounts-merge) |
 | [0735-asteroid-collision](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0739-daily-temperatures) |
 | [0747-min-cost-climbing-stairs](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0747-min-cost-climbing-stairs) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0435-non-overlapping-intervals) |
 | [0502-ipo](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0621-task-scheduler) |
+| [0721-accounts-merge](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0721-accounts-merge) |
 | [0767-reorganize-string](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0767-reorganize-string) |
 | [0853-car-fleet](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0853-car-fleet) |
 | [0876-hand-of-straights](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0876-hand-of-straights) |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0678-valid-parenthesis-string) |
+| [0721-accounts-merge](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0721-accounts-merge) |
 | [0752-open-the-lock](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0752-open-the-lock) |
 | [0767-reorganize-string](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0767-reorganize-string) |
 | [0768-partition-labels](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0768-partition-labels) |
@@ -296,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0621-task-scheduler) |
+| [0721-accounts-merge](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0721-accounts-merge) |
 | [0752-open-the-lock](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0752-open-the-lock) |
 | [0767-reorganize-string](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0767-reorganize-string) |
 | [0768-partition-labels](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0768-partition-labels) |
@@ -399,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0590-n-ary-tree-postorder-traversal](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0684-redundant-connection](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -430,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0463-island-perimeter) |
 | [0684-redundant-connection](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0743-network-delay-time) |
 | [0752-open-the-lock](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0752-open-the-lock) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -615,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0695-max-area-of-island) |
+| [0721-accounts-merge](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0721-accounts-merge) |
 ## Ordered Set
 |  |
 | ------- |

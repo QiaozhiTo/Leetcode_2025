@@ -1,21 +1,19 @@
 class Solution:
     def networkDelayTime(self, times: list[list[int]], n: int, k: int) -> int:
-        heap = [(0, k)]
+        heap= [(0, k)]
         heapq.heapify(heap)
         adj = defaultdict(list)
         for u, v, w in times:
-            adj[u].append([v, w])
+            adj[u].append((v, w))
         visit = set()
-        t = 0
+
+        time = 0
         while heap:
-            time, src = heapq.heappop(heap)
+            t, src = heapq.heappop(heap)
             if src in visit:
                 continue
+            time = t
             visit.add(src)
-            t = time
-            for v, w in adj[src]:
-                if v not in visit:
-                    heapq.heappush(heap, (time + w, v))
-        return t if len(visit) == n else -1
-
-                
+            for nxt, t2 in adj[src]:
+                heapq.heappush(heap, (t + t2, nxt))
+        return time if len(visit) == n else -1

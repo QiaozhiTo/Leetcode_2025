@@ -12,7 +12,7 @@ class Solution:
             cost, node, used = heapq.heappop(heap)
             if node == dst:
                 return cost
-            if used > k or used > minFlights[node]:
+            if used > k or used >= minFlights[node]:
                 continue
             minFlights[node] = used
             for to, pri in adj[node]:

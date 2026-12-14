@@ -1,18 +1,16 @@
 class Solution:
-    def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:
+    def combinationSum(self, candidates: list[int], target: int) -> list[list[int]]:
         res = []
-        curr = []
-        def dfs(i, total):
-            if sum(curr) == target:
-                res.append(curr[:])
+        subset = []
+        def dfs(i):
+            if sum(subset) == target:
+                res.append(subset[:])
                 return 
-            if i == len(candidates) or total > target:
+            if i >= len(candidates) or sum(subset) > target:
                 return 
-            curr.append(candidates[i])
-            dfs(i, total + candidates[i])
-            curr.pop()
-            dfs(i + 1, total)
-        dfs(0, 0)
+            subset.append(candidates[i])
+            dfs(i)
+            subset.pop()
+            dfs(i + 1)
+        dfs(0)
         return res
-
-        

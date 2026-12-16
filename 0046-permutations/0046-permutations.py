@@ -1,15 +1,17 @@
 class Solution:
-    def permute(self, nums: List[int]) -> List[List[int]]:
+    def permute(self, nums: list[int]) -> list[list[int]]:
         res = []
-        def dfs(nums, perm, pick):
-            if len(perm) == len(pick):
-                res.append(perm[:])
+
+        def dfs(nums, cur, pick):
+            if len(cur) == len(nums):
+                res.append(cur[:])
+                return 
             for i in range(len(nums)):
                 if not pick[i]:
-                    perm.append(nums[i])
+                    cur.append(nums[i])
                     pick[i] = True
-                    dfs(nums, perm, pick)
-                    perm.pop()
+                    dfs(nums, cur, pick)
+                    cur.pop()
                     pick[i] = False
         dfs(nums, [], [False]*len(nums))
         return res

@@ -1,20 +1,19 @@
 class Solution:
     def combinationSum2(self, candidates: list[int], target: int) -> list[list[int]]:
+        res = []
+        cur = []
         candidates.sort()
-        res = set()
-        def dfs(i, cur, total):
-            if total == target:
-                res.add(tuple(cur))
-                return
-            if i >= len(candidates) or total > target:
+        def dfs(i):
+            if sum(cur) == target:
+                res.append(cur[:])
                 return 
-
-
+            if i >= len(candidates) or sum(cur) > target:
+                return 
             cur.append(candidates[i])
-            dfs(i + 1, cur, total + candidates[i])
+            dfs(i + 1)
             cur.pop()
             while i + 1 < len(candidates) and candidates[i] == candidates[i + 1]:
                 i = i + 1
-            dfs(i + 1, cur, total)
-        dfs(0, [], 0)
-        return list(l for l in res)
+            dfs(i + 1)
+        dfs(0)
+        return res

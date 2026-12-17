@@ -1,19 +1,17 @@
 class Solution:
-    def generateParenthesis(self, n: int) -> List[str]:
-        res = []
-        stack = []
-        def dfs(openN, closeN):
-            if openN == closeN == n:
+    def generateParenthesis(self, n: int) -> list[str]:
+        res, stack = [], []
+        def dfs(l, r):
+            if l == r == n:
                 res.append("".join(stack))
                 return 
-            if openN < n:
-                stack.append('(')
-                dfs(openN+1, closeN)
+            if l < n:
+                stack.append("(")
+                dfs(l + 1, r)
                 stack.pop()
-            if closeN < openN:
-                stack.append(')')
-                dfs(openN, closeN+1)
+            if r < l:
+                stack.append(")")
+                dfs(l, r + 1)
                 stack.pop()
-        dfs(0,0)
+        dfs(0, 0)
         return res
-        

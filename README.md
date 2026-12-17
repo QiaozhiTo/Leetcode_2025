@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0022-generate-parentheses) |
 | [0071-simplify-path](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0091-decode-ways) |
 | [0127-word-ladder](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0131-palindrome-partitioning) |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0212-word-search-ii) |
@@ -275,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0212-word-search-ii) |
@@ -374,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0100-same-tree) |

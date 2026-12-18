@@ -3,18 +3,19 @@ class Solution:
         heap = [(0, src, 0)]
         heapq.heapify(heap)
         adj = defaultdict(list)
-        minFlights = [float('inf')] * n
-
+        minFlight = [float("inf")] * n
         for ori, to, pri in flights:
             adj[ori].append((to, pri))
-
+        
         while heap:
             cost, node, used = heapq.heappop(heap)
             if node == dst:
                 return cost
-            if used > k or used >= minFlights[node]:
+            
+            if used > k or used > minFlight[node]:
                 continue
-            minFlights[node] = used
-            for to, pri in adj[node]:
-                heapq.heappush(heap, (pri + cost, to, used + 1))
+            minFlight[node] = used
+
+            for nxt, pri in adj[node]:
+                heapq.heappush(heap, (cost + pri, nxt, used + 1))
         return -1

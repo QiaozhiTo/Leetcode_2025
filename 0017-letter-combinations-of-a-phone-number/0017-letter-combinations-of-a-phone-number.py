@@ -1,18 +1,22 @@
 class Solution:
-    def letterCombinations(self, digits: str) -> List[str]:
-        digitToLetter={
-            '2' : 'abc','3':'def', '4':'ghi','5':'jkl','6':'mno',
-            '7':'pqrs','8':'tuv','9':'wxyz'
+    def letterCombinations(self, digits: str) -> list[str]:
+        digitMap = {
+            '2': "abc",
+            '3': "def",
+            '4': "ghi",
+            '5': "jkl",
+            '6': "mno",
+            '7': "pqrs",
+            '8': "tuv",
+            '9': "wxyz"
         }
         res = []
-        
-        def backtrack(i, curStr):
+        def dfs(i, curStr):
             if len(curStr) == len(digits):
                 res.append(curStr)
                 return 
-            for c in digitToLetter[digits[i]]:
-                backtrack(i+1, curStr+c)
+            for c in digitMap[digits[i]]:
+                dfs(i + 1, curStr + c)
         if digits:
-            backtrack(0, "")
+            dfs(0, "")
         return res
-        

@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0427-construct-quad-tree](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0427-construct-quad-tree) |
 | [0435-non-overlapping-intervals](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0435-non-overlapping-intervals) |
 | [0463-island-perimeter](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0463-island-perimeter) |
+| [0473-matchsticks-to-square](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0473-matchsticks-to-square) |
 | [0502-ipo](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0621-task-scheduler) |
 | [0682-baseball-game](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0682-baseball-game) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0377-combination-sum-iv](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0435-non-overlapping-intervals) |
+| [0473-matchsticks-to-square](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0473-matchsticks-to-square) |
 | [0647-palindromic-substrings](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0678-valid-parenthesis-string) |
 | [0747-min-cost-climbing-stairs](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0747-min-cost-climbing-stairs) |
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0212-word-search-ii) |
+| [0473-matchsticks-to-square](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0473-matchsticks-to-square) |
 ## Matrix
 |  |
 | ------- |
@@ -549,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0090-subsets-ii) |
+| [0473-matchsticks-to-square](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0473-matchsticks-to-square) |
 ## Memoization
 |  |
 | ------- |
@@ -678,4 +682,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0022-generate-parentheses) |
+## Bitmask
+|  |
+| ------- |
+| [0473-matchsticks-to-square](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0473-matchsticks-to-square) |
 <!---LeetCode Topics End-->

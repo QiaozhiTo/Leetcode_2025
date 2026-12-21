@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0621-task-scheduler) |
 | [0682-baseball-game](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0682-baseball-game) |
 | [0695-max-area-of-island](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0695-max-area-of-island) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0721-accounts-merge](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0721-accounts-merge) |
 | [0735-asteroid-collision](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0739-daily-temperatures) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0473-matchsticks-to-square](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0473-matchsticks-to-square) |
 | [0647-palindromic-substrings](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0678-valid-parenthesis-string) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0747-min-cost-climbing-stairs](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0747-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Stack
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0212-word-search-ii) |
 | [0473-matchsticks-to-square](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0473-matchsticks-to-square) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Matrix
 |  |
 | ------- |
@@ -553,11 +556,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0090-subsets-ii) |
 | [0473-matchsticks-to-square](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0473-matchsticks-to-square) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0139-word-break) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Sliding Window
 |  |
 | ------- |
@@ -686,4 +691,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0473-matchsticks-to-square](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0473-matchsticks-to-square) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/QiaozhiTo/Leetcode_2025/tree/master/0698-partition-to-k-equal-sum-subsets) |
 <!---LeetCode Topics End-->
